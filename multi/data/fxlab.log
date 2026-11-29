@@ -1,25 +1,25 @@
-pairs 12 EURUSD=X:2601/17253 USDJPY=X:2601/17157 GBPUSD=X:2601/17256 USDCHF=X:2601/17192 AUDUSD=X:2601/17320 USDCAD=X:2601/17325 NZDUSD=X:2601/17322 EURGBP=X:2602/17276 EURJPY=X:2602/17261 GBPJPY=X:2602/17258 AUDJPY=X:2603/17264 GC=F:2516/13749
+pairs 12 EURUSD=X:2602/17264 USDJPY=X:2603/17169 GBPUSD=X:2603/17267 USDCHF=X:2603/17203 AUDUSD=X:2603/17332 USDCAD=X:2603/17337 NZDUSD=X:2603/17334 EURGBP=X:2603/17287 EURJPY=X:2604/17272 GBPJPY=X:2604/17269 AUDJPY=X:2605/17275 GC=F:2516/13762
 d_pb   best {"th":5,"k":1,"Rm":2,"H":10,"adx":20}
    train n 121 win 46% avgR 0.164 PF 1.32
-   TEST  n 198 win 36% avgR -0.067 PF 0.89  (2x cost: n 198 win 36% avgR -0.090 PF 0.86)  top5 median test avgR -0.044
-   acc-first {"th":5,"k":2,"Rm":1,"H":10,"adx":20} TEST n 190 win 47% avgR -0.039 PF 0.89
+   TEST  n 198 win 36% avgR -0.067 PF 0.89  (2x cost: n 198 win 36% avgR -0.090 PF 0.86)  top5 median test avgR -0.043
+   acc-first {"th":5,"k":2,"Rm":1,"H":10,"adx":20} TEST n 190 win 47% avgR -0.038 PF 0.90
 d_trail best {"k":3,"Rm":1.5,"H":20}
-   train n 271 win 51% avgR 0.017 PF 1.05
+   train n 270 win 50% avgR 0.016 PF 1.05
    TEST  n 310 win 50% avgR -0.067 PF 0.81  (2x cost: n 310 win 49% avgR -0.074 PF 0.80)  top5 median test avgR -0.051
 d_brk  best {"N":20,"tf":0,"k":2,"Rm":1,"H":40}
-   train n 416 win 53% avgR 0.058 PF 1.13
+   train n 417 win 53% avgR 0.058 PF 1.13
    TEST  n 511 win 48% avgR -0.061 PF 0.88  (2x cost: n 511 win 48% avgR -0.072 PF 0.86)  top5 median test avgR -0.047
    acc-first {"N":20,"tf":0,"k":2,"Rm":1,"H":40} TEST n 511 win 48% avgR -0.061 PF 0.88
-d_mr   best {"z":2.5,"adx":25,"k":1,"H":10,"confirm":0,"half":0}
-   train n 185 win 51% avgR 0.186 PF 1.39
-   TEST  n 188 win 47% avgR 0.169 PF 1.33  (2x cost: n 188 win 47% avgR 0.146 PF 1.28)  top5 median test avgR 0.094
+d_mr   best {"z":2.5,"adx":99,"k":1,"H":10,"confirm":0,"half":0}
+   train n 274 win 50% avgR 0.187 PF 1.39
+   TEST  n 296 win 44% avgR 0.092 PF 1.17  (2x cost: n 296 win 44% avgR 0.071 PF 1.13)  top5 median test avgR 0.092
    acc-first {"z":2.5,"adx":20,"k":2,"H":5,"confirm":0,"half":1} TEST n 98 win 60% avgR 0.042 PF 1.20
 d_mrfx best {"z":2.5,"adx":99,"k":1,"H":5,"confirm":0,"half":0}
-   train n 255 win 54% avgR 0.189 PF 1.51
+   train n 253 win 54% avgR 0.195 PF 1.53
    TEST  n 273 win 53% avgR 0.128 PF 1.32  (2x cost: n 273 win 53% avgR 0.106 PF 1.26)  top5 median test avgR 0.128
    acc-first {"z":2.5,"adx":20,"k":2,"H":5,"confirm":0,"half":1} TEST n 88 win 64% avgR 0.103 PF 1.62
 fx_live best {"tier":"all"}
-   train n 236 win 59% avgR 0.186 PF 1.60
+   train n 234 win 59% avgR 0.192 PF 1.62
    TEST  n 259 win 55% avgR 0.076 PF 1.21  (2x cost: n 259 win 55% avgR 0.057 PF 1.16)  top5 median test avgR 0.076
    acc-first {"tier":"all"} TEST n 259 win 55% avgR 0.076 PF 1.21
 fx_quiet best {"tier":"quiet"}
@@ -27,22 +27,22 @@ fx_quiet best {"tier":"quiet"}
    TEST  n 94 win 63% avgR 0.082 PF 1.34  (2x cost: n 94 win 63% avgR 0.066 PF 1.26)  top5 median test avgR 0.082
    acc-first {"tier":"quiet"} TEST n 94 win 63% avgR 0.082 PF 1.34
 fx_std best {"tier":"std"}
-   train n 146 win 54% avgR 0.233 PF 1.63
+   train n 144 win 54% avgR 0.243 PF 1.66
    TEST  n 166 win 51% avgR 0.066 PF 1.16  (2x cost: n 166 win 51% avgR 0.046 PF 1.11)  top5 median test avgR 0.066
    acc-first {"tier":"std"} TEST n 166 win 51% avgR 0.066 PF 1.16
 h_mr   best {"n":50,"z":3,"adx":22,"k":3,"H":24,"confirm":1,"half":0,"h0":7,"h1":20}
-   train n 266 win 54% avgR 0.034 PF 1.10
-   TEST  n 337 win 42% avgR -0.152 PF 0.65  (2x cost: n 337 win 41% avgR -0.204 PF 0.56)  top5 median test avgR -0.107
+   train n 262 win 54% avgR 0.022 PF 1.06
+   TEST  n 336 win 42% avgR -0.153 PF 0.65  (2x cost: n 336 win 40% avgR -0.206 PF 0.56)  top5 median test avgR -0.103
 d_mom  best {"L":120,"min":0.5,"k":2,"Rm":1,"H":20}
-   train n 234 win 53% avgR 0.022 PF 1.05
-   TEST  n 284 win 50% avgR 0.018 PF 1.04  (2x cost: n 284 win 50% avgR 0.007 PF 1.02)  top5 median test avgR -0.007
+   train n 236 win 53% avgR 0.022 PF 1.05
+   TEST  n 282 win 50% avgR 0.019 PF 1.04  (2x cost: n 282 win 50% avgR 0.007 PF 1.02)  top5 median test avgR -0.007
 h_pb   best {"th":10,"k":3,"Rm":1,"H":24,"adx":20,"e200":0,"h0":7,"h1":16}
-   train n 1210 win 51% avgR 0.006 PF 1.02
-   TEST  n 1154 win 48% avgR -0.078 PF 0.82  (2x cost: n 1154 win 47% avgR -0.127 PF 0.72)  top5 median test avgR -0.086
-h_lbo  best {"wMax":0.5,"trend":1,"stopMid":0,"Rm":1,"lastH":12}
-   train n 1337 win 50% avgR -0.027 PF 0.93
-   TEST  n 1320 win 48% avgR -0.079 PF 0.80  (2x cost: n 1320 win 46% avgR -0.156 PF 0.65)  top5 median test avgR -0.068
+   train n 1213 win 51% avgR 0.003 PF 1.01
+   TEST  n 1161 win 48% avgR -0.075 PF 0.82  (2x cost: n 1161 win 47% avgR -0.124 PF 0.72)  top5 median test avgR -0.083
+h_lbo  best {"wMax":0.5,"trend":1,"stopMid":0,"Rm":2,"lastH":12}
+   train n 1334 win 46% avgR -0.024 PF 0.94
+   TEST  n 1324 win 44% avgR -0.070 PF 0.84  (2x cost: n 1324 win 41% avgR -0.148 PF 0.69)  top5 median test avgR -0.070
 h_ema  best {"k":2,"Rm":2,"H":24,"adx":0,"h0":7,"h1":16}
-   train n 1594 win 41% avgR -0.035 PF 0.94
-   TEST  n 1526 win 39% avgR -0.079 PF 0.87  (2x cost: n 1526 win 38% avgR -0.159 PF 0.75)  top5 median test avgR -0.097
+   train n 1593 win 41% avgR -0.042 PF 0.93
+   TEST  n 1523 win 39% avgR -0.079 PF 0.87  (2x cost: n 1523 win 38% avgR -0.158 PF 0.75)  top5 median test avgR -0.098
 wrote multi/data/fxlab.json
