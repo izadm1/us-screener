@@ -1,0 +1,3 @@
+ticker,trade,bias,final,hist_win,hist_edge,trigger,stop,target_price,shares,hold_mins,planned_at
+AAPL,Long · Trend pullback,Long,55.0000,56.7774,0.0504,349.0600,345.2667,356.6466,32,339.7442,Fri 04 Dec 2026 08:57 ET
+XLP,Long · Breakout (ETF),Long,54.0000,44.9479,0.0014,92.5900,91.8770,93.4800,175,98.1681,Fri 04 Dec 2026 08:57 ET
