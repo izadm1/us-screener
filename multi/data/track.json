@@ -966,7 +966,28 @@
    "last": 1582.410034,
    "openR": 0.038572920451135646,
    "barsHeld": 0
+  },
+  {
+   "id": "SPY|TRAIL|1|2026-12-03",
+   "sym": "SPY",
+   "label": "SPY",
+   "cls": "etfs",
+   "side": 1,
+   "kind": "TRAIL",
+   "name": "Trend flip (ATR 20×3)",
+   "sigDate": "2026-12-03",
+   "logged": "2026-12-06T05:02:26.538Z",
+   "loggedDay": 1796428799,
+   "entry": 728.080017,
+   "stop": 700.946377118962,
+   "target": 768.7804768215569,
+   "Rm": 1.5,
+   "p": 0.5329654198432768,
+   "status": "open",
+   "last": 728.080017,
+   "openR": 0,
+   "barsHeld": 0
   }
  ],
- "updated": "2026-12-06T03:56:33.160Z"
+ "updated": "2026-12-06T05:02:26.538Z"
 }
