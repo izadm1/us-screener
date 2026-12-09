@@ -1,0 +1,4 @@
+ticker,trade,bias,final,hist_win,hist_edge,trigger,stop,target_price,shares,hold_mins,planned_at
+MRNA,Long · Gap & Go,Long,48.0000,52.6862,0.0208,266.7825,258.0329,284.2817,14,293.7764,Wed 09 Dec 2026 09:34 ET
+KRE,Long · Oversold bounce (ETF),Long,35.0000,43.3140,0.0002,65.6878,64.9749,67.1135,175,229.3401,Wed 09 Dec 2026 09:34 ET
+OKLO,Long · Gap & Go,Long,34.0000,49.9030,0.0051,20.0650,19.0870,21.7480,127,175.8891,Wed 09 Dec 2026 09:34 ET
