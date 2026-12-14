@@ -1,1007 +1,920 @@
 {
 "AAPL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Apple Inc.",
 "sector": "Technology",
-"mcap": 5026245771264,
-"fscore": 9,
-"altz": 12.84
+"mcap": 4921323159552,
+"fscore": 7
 },
 "MSFT": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Microsoft Corporation",
 "sector": "Technology",
-"mcap": 3341787594752,
-"fscore": 6,
-"altz": 8.19
+"mcap": 3266857140224,
+"fscore": 6
 },
 "NVDA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "NVIDIA Corporation",
 "sector": "Technology",
-"mcap": 3351845011456,
+"mcap": 3060719943680,
 "fscore": 4
 },
 "AMZN": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Amazon.com, Inc.",
 "sector": "Consumer Cyclical",
-"mcap": 2752159940608,
-"fscore": 6,
-"altz": 5.78
+"mcap": 2729127968768,
+"fscore": 5
 },
 "GOOGL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Alphabet Inc.",
 "sector": "Communication Services",
-"mcap": 3508584841216,
-"fscore": 6
+"mcap": 3305241837568,
+"fscore": 5
 },
 "META": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Meta Platforms, Inc.",
 "sector": "Communication Services",
-"mcap": 1599440158720,
-"fscore": 5,
-"altz": 8.47
+"mcap": 1757006921728,
+"fscore": 4
 },
 "TSLA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Tesla, Inc.",
 "sector": "Consumer Cyclical",
-"mcap": 1623200104448,
-"fscore": 5,
-"altz": 19.27
+"mcap": 1380184621056,
+"fscore": 4
 },
 "AVGO": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Broadcom Inc.",
 "sector": "Technology",
-"mcap": 1514099965952,
-"fscore": 8,
-"altz": 11.16
+"mcap": 1674589372416,
+"fscore": 6
 },
 "ORCL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Oracle Corporation",
 "sector": "Technology",
-"mcap": 304038871040,
-"fscore": 5,
-"altz": 1.39
+"mcap": 302978859008,
+"fscore": 5
 },
 "AMD": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Advanced Micro Devices, Inc.",
 "sector": "Technology",
-"mcap": 746666328064,
-"fscore": 7,
-"altz": 33.2
+"mcap": 695590977536,
+"fscore": 5
 },
 "NFLX": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Netflix, Inc.",
 "sector": "Communication Services",
-"mcap": 238084784128,
-"fscore": 7,
-"altz": 7.65
+"mcap": 254140514304,
+"fscore": 5
 },
 "CRM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Salesforce, Inc.",
 "sector": "Technology",
-"mcap": 143463071744,
-"fscore": 7,
-"altz": 2.43
+"mcap": 130981806080,
+"fscore": 5
 },
 "ADBE": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Adobe Inc.",
 "sector": "Technology",
-"mcap": 85079121920,
-"fscore": 7,
-"altz": 6.82
+"mcap": 80910786560,
+"fscore": 5
 },
 "INTC": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Intel Corporation",
 "sector": "Technology",
-"mcap": 310980640768,
-"fscore": 6,
-"altz": 2.99
+"mcap": 290464759808,
+"fscore": 5
 },
 "QCOM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "QUALCOMM Incorporated",
 "sector": "Technology",
-"mcap": 173307904000,
-"fscore": 5,
-"altz": 5.51
+"mcap": 166545489920,
+"fscore": 5
 },
 "TXN": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Texas Instruments Incorporated",
 "sector": "Technology",
-"mcap": 257856847872,
-"fscore": 7,
-"altz": 12.04
+"mcap": 252063547392,
+"fscore": 6
 },
 "MU": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Micron Technology, Inc.",
 "sector": "Technology",
-"mcap": 825188024320,
-"fscore": 8,
-"altz": 12.3
+"mcap": 858861535232,
+"fscore": 6
 },
 "AMAT": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Applied Materials, Inc.",
 "sector": "Technology",
-"mcap": 255220940800,
-"fscore": 3
+"mcap": 245912027136,
+"fscore": 5
 },
 "LRCX": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Lam Research Corporation",
 "sector": "Technology",
-"mcap": 245462089728,
-"fscore": 8,
-"altz": 18.06
+"mcap": 227536486400,
+"fscore": 6
 },
 "KLAC": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "KLA Corporation",
 "sector": "Technology",
-"mcap": 189776478208,
-"fscore": 7,
-"altz": 12.48
+"mcap": 185150963712,
+"fscore": 6
 },
 "ARM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Arm Holdings plc",
 "sector": "Technology",
-"mcap": 172687294464,
-"fscore": 6,
-"altz": 44.77
+"mcap": 167936491520,
+"fscore": 4
 },
 "SMCI": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Super Micro Computer, Inc.",
 "sector": "Technology",
-"mcap": 16170848256,
-"fscore": 2,
-"altz": 3.35
+"mcap": 14226126848,
+"fscore": 2
 },
 "PLTR": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Palantir Technologies Inc.",
 "sector": "Technology",
-"mcap": 428697812992,
-"fscore": 8,
-"altz": 183.55
+"mcap": 433299947520,
+"fscore": 6
 },
 "SNOW": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Snowflake Inc.",
 "sector": "Technology",
-"mcap": 104434278400,
-"fscore": 5,
-"altz": 7.45
+"mcap": 94392999936,
+"fscore": 3
 },
 "CRWD": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "CrowdStrike Holdings, Inc.",
 "sector": "Technology",
-"mcap": 275488768000,
-"fscore": 4,
-"altz": 25.58
+"mcap": 238480031744,
+"fscore": 4
 },
 "PANW": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Palo Alto Networks, Inc.",
 "sector": "Technology",
-"mcap": 383086788608,
-"fscore": 3,
-"altz": 11.28
+"mcap": 361092218880,
+"fscore": 3
 },
 "NET": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Cloudflare, Inc.",
 "sector": "Technology",
-"mcap": 137626206208,
-"fscore": 4,
-"altz": 18.53
+"mcap": 110897315840,
+"fscore": 4
 },
 "DDOG": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Datadog, Inc.",
 "sector": "Technology",
-"mcap": 67348877312,
-"fscore": 6,
-"altz": 15.18
+"mcap": 59698388992,
+"fscore": 5
 },
 "SHOP": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Shopify Inc.",
 "sector": "Technology",
-"mcap": 182261563392,
-"fscore": 6,
-"altz": 65.71
+"mcap": 207490269184,
+"fscore": 5
 },
 "UBER": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Uber Technologies, Inc.",
 "sector": "Technology",
-"mcap": 131824934912,
-"fscore": 6,
-"altz": 3.31
+"mcap": 123269390336,
+"fscore": 5
 },
 "ABNB": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Airbnb, Inc.",
 "sector": "Consumer Cyclical",
-"mcap": 107688099840,
-"fscore": 6,
-"altz": 5.47
+"mcap": 113148289024,
+"fscore": 5
 },
 "COIN": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Coinbase Global, Inc.",
 "sector": "Financial Services",
-"mcap": 24178196480,
-"fscore": 4,
-"altz": 2.16
+"mcap": 25822375936,
+"fscore": 4
 },
 "MSTR": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Strategy Inc",
 "sector": "Technology",
-"mcap": 27415916544,
-"fscore": 3,
-"altz": 1.45
+"mcap": 25873874944,
+"fscore": 3
 },
 "HOOD": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Robinhood Markets, Inc.",
 "sector": "Financial Services",
-"mcap": 62187925504,
-"fscore": 5,
-"altz": 1.74
+"mcap": 60449976320,
+"fscore": 3
 },
 "SOFI": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "SoFi Technologies, Inc.",
 "sector": "Financial Services",
-"mcap": 16794053632,
+"mcap": 16534486016,
 "fscore": 2
 },
 "RBLX": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Roblox Corporation",
 "sector": "Communication Services",
-"mcap": 42756714496,
-"fscore": 6,
-"altz": 2.18
+"mcap": 51230760960,
+"fscore": 4
 },
 "U": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Unity Software Inc.",
 "sector": "Technology",
-"mcap": 22200311808,
-"fscore": 6,
-"altz": 3.46
+"mcap": 23385333760,
+"fscore": 4
 },
 "DELL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Dell Technologies Inc.",
 "sector": "Technology",
-"mcap": 225821622272,
-"fscore": 7,
-"altz": 2.69
+"mcap": 187558461440,
+"fscore": 7
 },
 "ANET": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Arista Networks, Inc.",
 "sector": "Technology",
-"mcap": 247690035200,
-"fscore": 5,
-"altz": 23.47
+"mcap": 239490547712,
+"fscore": 5
 },
 "MRVL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Marvell Technology, Inc.",
 "sector": "Technology",
-"mcap": 136715657216,
-"fscore": 8,
-"altz": 11.39
+"mcap": 133970722816,
+"fscore": 6
 },
 "JPM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "JP Morgan Chase & Co.",
 "sector": "Financial Services",
-"mcap": 844085526528,
+"mcap": 804384145408,
 "fscore": 3
 },
 "BAC": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Bank of America Corporation",
 "sector": "Financial Services",
-"mcap": 322929786880,
-"fscore": 5
+"mcap": 312786485248,
+"fscore": 4
 },
 "WFC": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Wells Fargo & Company",
 "sector": "Financial Services",
-"mcap": 241919115264,
+"mcap": 226969911296,
 "fscore": 3
 },
 "GS": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Goldman Sachs Group, Inc. (The)",
 "sector": "Financial Services",
-"mcap": 236372148224,
-"fscore": 4
+"mcap": 228593074176,
+"fscore": 3
 },
 "MS": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Morgan Stanley",
 "sector": "Financial Services",
-"mcap": 265561145344,
+"mcap": 253463199744,
 "fscore": 3
 },
 "C": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Citigroup, Inc.",
 "sector": "Financial Services",
-"mcap": 192980287488,
+"mcap": 178232426496,
 "fscore": 3
 },
 "SCHW": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Charles Schwab Corporation (The",
 "sector": "Financial Services",
-"mcap": 155150827520,
-"fscore": 7
+"mcap": 155962048512,
+"fscore": 6
 },
 "V": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Visa Inc.",
 "sector": "Financial Services",
-"mcap": 804103847936,
-"fscore": 7,
-"altz": 9.97
+"mcap": 800530038784,
+"fscore": 5
 },
 "MA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Mastercard Incorporated",
 "sector": "Financial Services",
-"mcap": 581997953024,
-"fscore": 9,
-"altz": 11.52
+"mcap": 576134905856,
+"fscore": 7
 },
 "PYPL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "PayPal Holdings, Inc.",
 "sector": "Financial Services",
-"mcap": 47771156480,
-"fscore": 9,
-"altz": 1.94
+"mcap": 46093230080,
+"fscore": 7
 },
 "AXP": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "American Express Company",
 "sector": "Financial Services",
-"mcap": 207227387904,
+"mcap": 201514287104,
 "fscore": 4
 },
 "BRK-B": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Berkshire Hathaway Inc. New",
 "sector": "Financial Services",
-"mcap": 1236364034048,
+"mcap": 1191260454912,
 "fscore": 4
 },
 "UNH": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "UnitedHealth Group Incorporated",
 "sector": "Healthcare",
-"mcap": 324503535616,
-"fscore": 6,
-"altz": 2.92
+"mcap": 306161975296,
+"fscore": 5
 },
 "LLY": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Eli Lilly and Company",
 "sector": "Healthcare",
-"mcap": 1268483227648,
-"fscore": 7,
-"altz": 10.83
+"mcap": 1224649736192,
+"fscore": 5
 },
 "JNJ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Johnson & Johnson",
 "sector": "Healthcare",
-"mcap": 645857280000,
+"mcap": 622241579008,
 "fscore": 3
 },
 "ABBV": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "AbbVie Inc.",
 "sector": "Healthcare",
-"mcap": 511813255168,
-"fscore": 7,
-"altz": 2.64
+"mcap": 513987444736,
+"fscore": 5
 },
 "MRK": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Merck & Company, Inc.",
 "sector": "Healthcare",
-"mcap": 356375920640,
-"fscore": 4,
-"altz": 4.44
+"mcap": 343088234496,
+"fscore": 4
 },
 "PFE": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Pfizer, Inc.",
 "sector": "Healthcare",
-"mcap": 164497784832,
-"fscore": 5,
-"altz": 2.08
-},
-"TMO": {
-"asof": "2026-12-07",
-"name": "Thermo Fisher Scientific Inc",
-"sector": "Healthcare",
-"mcap": 261554552832,
-"fscore": 5,
-"altz": 4.32
-},
-"ISRG": {
-"asof": "2026-12-07",
-"name": "Intuitive Surgical, Inc.",
-"sector": "Healthcare",
-"mcap": 146155388928,
-"fscore": 5,
-"altz": 36.74
-},
-"AMGN": {
-"asof": "2026-12-07",
-"name": "Amgen Inc.",
-"sector": "Healthcare",
-"mcap": 262531399680,
-"fscore": 7,
-"altz": 2.41
-},
-"GILD": {
-"asof": "2026-12-07",
-"name": "Gilead Sciences, Inc.",
-"sector": "Healthcare",
-"mcap": 216960024576,
-"fscore": 8,
-"altz": 5.14
-},
-"NVO": {
-"asof": "2026-12-07",
-"name": "Novo Nordisk A/S",
-"sector": "Healthcare",
-"mcap": 181624193024,
-"fscore": 4,
-"altz": 2.11
-},
-"WMT": {
-"asof": "2026-12-07",
-"name": "Walmart Inc.",
-"sector": "Consumer Defensive",
-"mcap": 1003745312768,
-"fscore": 7,
-"altz": 6.67
-},
-"COST": {
-"asof": "2026-12-07",
-"name": "Costco Wholesale Corporation",
-"sector": "Consumer Defensive",
-"mcap": 489675653120,
-"fscore": 5,
-"altz": 9.87
-},
-"HD": {
-"asof": "2026-12-07",
-"name": "Home Depot, Inc. (The)",
-"sector": "Consumer Cyclical",
-"mcap": 356023697408,
-"fscore": 4,
-"altz": 5.82
-},
-"LOW": {
-"asof": "2026-12-07",
-"name": "Lowe's Companies, Inc.",
-"sector": "Consumer Cyclical",
-"mcap": 134387810304,
-"fscore": 5,
-"altz": 3.23
-},
-"MCD": {
-"asof": "2026-12-07",
-"name": "McDonald's Corporation",
-"sector": "Consumer Cyclical",
-"mcap": 200894578688,
-"fscore": 6,
-"altz": 4.76
-},
-"SBUX": {
-"asof": "2026-12-07",
-"name": "Starbucks Corporation",
-"sector": "Consumer Cyclical",
-"mcap": 124692733952,
-"fscore": 7,
-"altz": 3.39
-},
-"NKE": {
-"asof": "2026-12-07",
-"name": "Nike, Inc.",
-"sector": "Consumer Cyclical",
-"mcap": 51599630336,
-"fscore": 4,
-"altz": 3.22
-},
-"KO": {
-"asof": "2026-12-07",
-"name": "Coca-Cola Company (The)",
-"sector": "Consumer Defensive",
-"mcap": 411778088960,
-"fscore": 7,
-"altz": 5.7
-},
-"PEP": {
-"asof": "2026-12-07",
-"name": "Pepsico, Inc.",
-"sector": "Consumer Defensive",
-"mcap": 188289941504,
-"fscore": 5,
-"altz": 3.42
-},
-"PG": {
-"asof": "2026-12-07",
-"name": "Procter & Gamble Company (The)",
-"sector": "Consumer Defensive",
-"mcap": 407651680256,
-"fscore": 6,
-"altz": 6.01
-},
-"DIS": {
-"asof": "2026-12-07",
-"name": "Walt Disney Company (The)",
-"sector": "Communication Services",
-"mcap": 222095097856,
-"fscore": 7,
-"altz": 2.69
-},
-"TGT": {
-"asof": "2026-12-07",
-"name": "Target Corporation",
-"sector": "Consumer Defensive",
-"mcap": 80062922752,
-"fscore": 6,
-"altz": 3.35
-},
-"LULU": {
-"asof": "2026-12-07",
-"name": "lululemon athletica inc.",
-"sector": "Consumer Cyclical",
-"mcap": 11879112704,
-"fscore": 4,
-"altz": 5.3
-},
-"CMG": {
-"asof": "2026-12-07",
-"name": "Chipotle Mexican Grill, Inc.",
-"sector": "Consumer Cyclical",
-"mcap": 48891285504,
-"fscore": 6,
-"altz": 6.96
-},
-"XOM": {
-"asof": "2026-12-07",
-"name": "ExxonMobil Holdings Corporation",
-"sector": "Energy",
-"mcap": 662057844736,
-"fscore": 5,
-"altz": 4.74
-},
-"CVX": {
-"asof": "2026-12-07",
-"name": "Chevron Corporation",
-"sector": "Energy",
-"mcap": 414270652416,
-"fscore": 5,
-"altz": 3.57
-},
-"COP": {
-"asof": "2026-12-07",
-"name": "ConocoPhillips",
-"sector": "Energy",
-"mcap": 162370076672,
-"fscore": 7,
-"altz": 3.38
-},
-"OXY": {
-"asof": "2026-12-07",
-"name": "Occidental Petroleum Corporatio",
-"sector": "Energy",
-"mcap": 54554255360,
-"fscore": 4,
-"altz": 1.46
-},
-"SLB": {
-"asof": "2026-12-07",
-"name": "SLB Limited",
-"sector": "Energy",
-"mcap": 71484112896,
-"fscore": 4,
-"altz": 3.06
-},
-"CAT": {
-"asof": "2026-12-07",
-"name": "Caterpillar, Inc.",
-"sector": "Industrials",
-"mcap": 268351537152,
-"fscore": 6,
-"altz": 4.3
-},
-"DE": {
-"asof": "2026-12-07",
-"name": "Deere & Company",
-"sector": "Industrials",
-"mcap": 180692156416,
-"fscore": 5,
-"altz": 3.34
-},
-"BA": {
-"asof": "2026-12-07",
-"name": "Boeing Company (The)",
-"sector": "Industrials",
-"mcap": 134312337408,
-"fscore": 6,
-"altz": 1.42
-},
-"GE": {
-"asof": "2026-12-07",
-"name": "GE Aerospace",
-"sector": "Industrials",
-"mcap": 348053602304,
-"fscore": 6,
-"altz": 3.46
-},
-"LMT": {
-"asof": "2026-12-07",
-"name": "Lockheed Martin Corporation",
-"sector": "Industrials",
-"mcap": 144865312768,
-"fscore": 6,
-"altz": 3.65
-},
-"RTX": {
-"asof": "2026-12-07",
-"name": "RTX Corporation",
-"sector": "Industrials",
-"mcap": 278335586304,
-"fscore": 8,
-"altz": 2.8
-},
-"HON": {
-"asof": "2026-12-07",
-"name": "Honeywell International Inc.",
-"sector": "Industrials",
-"mcap": 73862029312,
-"fscore": 5,
-"altz": 2.65
-},
-"UPS": {
-"asof": "2026-12-07",
-"name": "United Parcel Service, Inc.",
-"sector": "Industrials",
-"mcap": 101410004992,
-"fscore": 6,
-"altz": 3.1
-},
-"FCX": {
-"asof": "2026-12-07",
-"name": "Freeport-McMoRan, Inc.",
-"sector": "Basic Materials",
-"mcap": 77572644864,
-"fscore": 6,
-"altz": 2.72
-},
-"NEM": {
-"asof": "2026-12-07",
-"name": "Newmont Corporation",
-"sector": "Basic Materials",
-"mcap": 118914883584,
-"fscore": 9,
-"altz": 4.4
-},
-"RIVN": {
-"asof": "2026-12-07",
-"name": "Rivian Automotive, Inc.",
-"sector": "Consumer Cyclical",
-"mcap": 17971204096,
-"fscore": 4,
-"altz": -1.47
-},
-"LCID": {
-"asof": "2026-12-07",
-"name": "Lucid Group, Inc.",
-"sector": "Consumer Cyclical",
-"mcap": 1089695232,
-"fscore": 2,
-"altz": -3.29
-},
-"NIO": {
-"asof": "2026-12-07",
-"name": "NIO Inc.",
-"sector": "Consumer Cyclical",
-"mcap": 6013601280,
-"fscore": 6,
-"altz": -1.09
-},
-"MARA": {
-"asof": "2026-12-07",
-"name": "MARA Holdings, Inc.",
-"sector": "Financial Services",
-"mcap": 1966087424,
-"fscore": 2,
-"altz": -0.4
-},
-"RIOT": {
-"asof": "2026-12-07",
-"name": "Riot Platforms, Inc.",
-"sector": "Financial Services",
-"mcap": 6989677056,
-"fscore": 2,
-"altz": 3.03
-},
-"AFRM": {
-"asof": "2026-12-07",
-"name": "Affirm Holdings, Inc.",
-"sector": "Financial Services",
-"mcap": 21323978752,
-"fscore": 6,
-"altz": 2.56
-},
-"UPST": {
-"asof": "2026-12-07",
-"name": "Upstart Holdings, Inc.",
-"sector": "Financial Services",
-"mcap": 1682930688,
+"mcap": 158569938944,
 "fscore": 3
 },
+"TMO": {
+"asof": "2026-12-14",
+"name": "Thermo Fisher Scientific Inc",
+"sector": "Healthcare",
+"mcap": 248742133760,
+"fscore": 5
+},
+"ISRG": {
+"asof": "2026-12-14",
+"name": "Intuitive Surgical, Inc.",
+"sector": "Healthcare",
+"mcap": 139583029248,
+"fscore": 4
+},
+"AMGN": {
+"asof": "2026-12-14",
+"name": "Amgen Inc.",
+"sector": "Healthcare",
+"mcap": 255483314176,
+"fscore": 5
+},
+"GILD": {
+"asof": "2026-12-14",
+"name": "Gilead Sciences, Inc.",
+"sector": "Healthcare",
+"mcap": 206181466112,
+"fscore": 6
+},
+"NVO": {
+"asof": "2026-12-14",
+"name": "Novo Nordisk A/S",
+"sector": "Healthcare",
+"mcap": 179112361984,
+"fscore": 4
+},
+"WMT": {
+"asof": "2026-12-14",
+"name": "Walmart Inc.",
+"sector": "Consumer Defensive",
+"mcap": 983236411392,
+"fscore": 6
+},
+"COST": {
+"asof": "2026-12-14",
+"name": "Costco Wholesale Corporation",
+"sector": "Consumer Defensive",
+"mcap": 465493983232,
+"fscore": 5
+},
+"HD": {
+"asof": "2026-12-14",
+"name": "Home Depot, Inc. (The)",
+"sector": "Consumer Cyclical",
+"mcap": 345276809216,
+"fscore": 4
+},
+"LOW": {
+"asof": "2026-12-14",
+"name": "Lowe's Companies, Inc.",
+"sector": "Consumer Cyclical",
+"mcap": 128272392192,
+"fscore": 4
+},
+"MCD": {
+"asof": "2026-12-14",
+"name": "McDonald's Corporation",
+"sector": "Consumer Cyclical",
+"mcap": 200287600640,
+"fscore": 5
+},
+"SBUX": {
+"asof": "2026-12-14",
+"name": "Starbucks Corporation",
+"sector": "Consumer Cyclical",
+"mcap": 117156675584,
+"fscore": 6
+},
+"NKE": {
+"asof": "2026-12-14",
+"name": "Nike, Inc.",
+"sector": "Consumer Cyclical",
+"mcap": 50738147328,
+"fscore": 3
+},
+"KO": {
+"asof": "2026-12-14",
+"name": "Coca-Cola Company (The)",
+"sector": "Consumer Defensive",
+"mcap": 405153153024,
+"fscore": 6
+},
+"PEP": {
+"asof": "2026-12-14",
+"name": "Pepsico, Inc.",
+"sector": "Consumer Defensive",
+"mcap": 182566436864,
+"fscore": 5
+},
+"PG": {
+"asof": "2026-12-14",
+"name": "Procter & Gamble Company (The)",
+"sector": "Consumer Defensive",
+"mcap": 401115512832,
+"fscore": 5
+},
+"DIS": {
+"asof": "2026-12-14",
+"name": "Walt Disney Company (The)",
+"sector": "Communication Services",
+"mcap": 224947503104,
+"fscore": 5
+},
+"TGT": {
+"asof": "2026-12-14",
+"name": "Target Corporation",
+"sector": "Consumer Defensive",
+"mcap": 74385539072,
+"fscore": 6
+},
+"LULU": {
+"asof": "2026-12-14",
+"name": "lululemon athletica inc.",
+"sector": "Consumer Cyclical",
+"mcap": 10325554176,
+"fscore": 4
+},
+"CMG": {
+"asof": "2026-12-14",
+"name": "Chipotle Mexican Grill, Inc.",
+"sector": "Consumer Cyclical",
+"mcap": 50611646464,
+"fscore": 5
+},
+"XOM": {
+"asof": "2026-12-14",
+"name": "ExxonMobil Holdings Corporation",
+"sector": "Energy",
+"mcap": 622244593664,
+"fscore": 5
+},
+"CVX": {
+"asof": "2026-12-14",
+"name": "Chevron Corporation",
+"sector": "Energy",
+"mcap": 387265298432,
+"fscore": 4
+},
+"COP": {
+"asof": "2026-12-14",
+"name": "ConocoPhillips",
+"sector": "Energy",
+"mcap": 151776346112,
+"fscore": 6
+},
+"OXY": {
+"asof": "2026-12-14",
+"name": "Occidental Petroleum Corporatio",
+"sector": "Energy",
+"mcap": 50104725504,
+"fscore": 4
+},
+"SLB": {
+"asof": "2026-12-14",
+"name": "SLB Limited",
+"sector": "Energy",
+"mcap": 65107664896,
+"fscore": 4
+},
+"CAT": {
+"asof": "2026-12-14",
+"name": "Caterpillar, Inc.",
+"sector": "Industrials",
+"mcap": 242524913664,
+"fscore": 6
+},
+"DE": {
+"asof": "2026-12-14",
+"name": "Deere & Company",
+"sector": "Industrials",
+"mcap": 169653698560,
+"fscore": 5
+},
+"BA": {
+"asof": "2026-12-14",
+"name": "Boeing Company (The)",
+"sector": "Industrials",
+"mcap": 126688968704,
+"fscore": 4
+},
+"GE": {
+"asof": "2026-12-14",
+"name": "GE Aerospace",
+"sector": "Industrials",
+"mcap": 357736120320,
+"fscore": 4
+},
+"LMT": {
+"asof": "2026-12-14",
+"name": "Lockheed Martin Corporation",
+"sector": "Industrials",
+"mcap": 140991381504,
+"fscore": 5
+},
+"RTX": {
+"asof": "2026-12-14",
+"name": "RTX Corporation",
+"sector": "Industrials",
+"mcap": 278038708224,
+"fscore": 6
+},
+"HON": {
+"asof": "2026-12-14",
+"name": "Honeywell International Inc.",
+"sector": "Industrials",
+"mcap": 72281579520,
+"fscore": 4
+},
+"UPS": {
+"asof": "2026-12-14",
+"name": "United Parcel Service, Inc.",
+"sector": "Industrials",
+"mcap": 93346586624,
+"fscore": 5
+},
+"FCX": {
+"asof": "2026-12-14",
+"name": "Freeport-McMoRan, Inc.",
+"sector": "Basic Materials",
+"mcap": 73239134208,
+"fscore": 6
+},
+"NEM": {
+"asof": "2026-12-14",
+"name": "Newmont Corporation",
+"sector": "Basic Materials",
+"mcap": 112399138816,
+"fscore": 7
+},
+"RIVN": {
+"asof": "2026-12-14",
+"name": "Rivian Automotive, Inc.",
+"sector": "Consumer Cyclical",
+"mcap": 17729103872,
+"fscore": 2
+},
+"LCID": {
+"asof": "2026-12-14",
+"name": "Lucid Group, Inc.",
+"sector": "Consumer Cyclical",
+"mcap": 1180833408,
+"fscore": 0
+},
+"NIO": {
+"asof": "2026-12-14",
+"name": "NIO Inc.",
+"sector": "Consumer Cyclical",
+"mcap": 6589904896,
+"fscore": 4
+},
+"MARA": {
+"asof": "2026-12-14",
+"name": "MARA Holdings, Inc.",
+"sector": "Financial Services",
+"mcap": 1797565696,
+"fscore": 1
+},
+"RIOT": {
+"asof": "2026-12-14",
+"name": "Riot Platforms, Inc.",
+"sector": "Financial Services",
+"mcap": 6179279872,
+"fscore": 0
+},
+"AFRM": {
+"asof": "2026-12-14",
+"name": "Affirm Holdings, Inc.",
+"sector": "Financial Services",
+"mcap": 22432552960,
+"fscore": 5
+},
+"UPST": {
+"asof": "2026-12-14",
+"name": "Upstart Holdings, Inc.",
+"sector": "Financial Services",
+"mcap": 1631003776,
+"fscore": 2
+},
 "IONQ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "IonQ, Inc.",
 "sector": "Technology",
-"mcap": 14344709120,
-"fscore": 4,
-"altz": 3.01
+"mcap": 13423575040,
+"fscore": 4
 },
 "RKLB": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Rocket Lab Corporation",
 "sector": "Industrials",
-"mcap": 37639331840,
-"fscore": 5,
-"altz": 37.37
+"mcap": 37578764288,
+"fscore": 4
 },
 "SOUN": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "SoundHound AI, Inc.",
 "sector": "Technology",
-"mcap": 1455412352,
-"fscore": 4,
-"altz": 2.6
+"mcap": 1264938880,
+"fscore": 3
 },
 "SPY": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street SPDR S&P 500 ETF T"
 },
 "QQQ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Invesco QQQ Trust, Series 1"
 },
 "DIA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street SPDR Dow Jones Ind"
 },
 "IWM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares Russell 2000 Index Fund"
 },
 "VTI": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Vanguard Morningstar Total Stoc"
 },
 "VOO": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Vanguard S&P 500 ETF"
 },
 "RSP": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Invesco S&P 500 Equal Weight ET"
 },
 "XLK": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Technology Select "
 },
 "XLF": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Financial Select S"
 },
 "XLE": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Energy Select Sect"
 },
 "XLV": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Health Care Select"
 },
 "XLI": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Industrial Select "
 },
 "XLY": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Consumer Discretio"
 },
 "XLP": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Consumer Staples S"
 },
 "XLU": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Utilities Select S"
 },
 "XLB": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Materials Select S"
 },
 "XLRE": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Real Estate Select"
 },
 "XLC": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street Communication Serv"
 },
 "SMH": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "VanEck Semiconductor ETF"
 },
 "SOXX": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares PHLX SOX Semiconductor "
 },
 "ARKK": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "ARK Innovation ETF"
 },
 "IGV": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares Expanded Tech-Software "
 },
 "KRE": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street SPDR S&P Regional "
 },
 "XBI": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street SPDR S&P Biotech E"
 },
 "ITB": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares U.S. Home Construction "
 },
 "XHB": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "State Street SPDR S&P Homebuild"
 },
 "JETS": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "U.S. Global Jets ETF"
 },
 "TLT": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares 20+ Year Treasury Bond "
 },
 "IEF": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares 7-10 Year Treasury Bond"
 },
 "SHY": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares 1-3 Year Treasury Bond "
 },
 "HYG": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares iBoxx $ High Yield Corp"
 },
 "LQD": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares iBoxx $ Investment Grad"
 },
 "GLD": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "SPDR Gold Shares"
 },
 "SLV": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares Silver Trust"
 },
 "USO": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "United States Oil Fund"
 },
 "UNG": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "United States Natural Gas Fund "
 },
 "DBC": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Invesco DB Commodity Index Trac"
 },
 "EEM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares MSCI Emerging Index Fun"
 },
 "EFA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares MSCI EAFE ETF"
 },
 "FXI": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares China Large-Cap ETF"
 },
 "EWJ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares MSCI Japan Index Fund"
 },
 "EWZ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares MSCI Brazil ETF"
 },
 "INDA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Ishares MSCI India ETF"
 },
 "EWM": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares MSCI Malaysia Index Fun"
 },
 "TQQQ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "ProShares UltraPro QQQ"
 },
 "SQQQ": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "ProShares UltraPro Short QQQ"
 },
 "SOXL": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Direxion Daily Semiconductor Bu"
 },
 "SOXS": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "Direxion Daily Semiconductor Be"
 },
 "UVXY": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "ProShares Ultra VIX Short Term "
 },
 "IBIT": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares Bitcoin Trust ETF"
 },
 "ETHA": {
-"asof": "2026-12-07",
+"asof": "2026-12-14",
 "name": "iShares Ethereum Trust ETF"
 }
 }
